@@ -1,0 +1,3 @@
+time,city,query,intent,results,source
+2026-06-11 01:38,Bengaluru,restaurants nearby,food,6,Reliable fallback dataset (live API timed out/no results)
+2026-06-11 01:38,Bengaluru,cafes nearby,food,6,Reliable fallback dataset (live API timed out/no results)
